@@ -1,0 +1,7 @@
+{
+  "name": "FitLens AI",
+  "description": "An intelligent fitness tracker that uses computer vision to log meals instantly and tracks your workout progress.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
